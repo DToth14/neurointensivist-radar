@@ -1,12 +1,12 @@
 {
   "meta": {
     "project": "Neurointensivist Radar",
-    "generated_at": "2026-12-16T07:56:30Z",
+    "generated_at": "2026-12-16T18:48:11Z",
     "mode": "live",
     "note": "A monitored subset of publicly accessible job listings, not an exhaustive census. Date reflects detection time.",
     "scan_interval_minutes": 60,
     "scan_state": "complete",
-    "last_scan_at": "2026-12-16T07:56:30Z",
+    "last_scan_at": "2026-12-16T18:48:11Z",
     "data_version": 2,
     "source_status": [
       {
@@ -87,31 +87,6 @@
       "id": "ncc-93cb5b2795321641",
       "first_seen": "2026-11-06T11:48:33Z",
       "last_seen": "2026-11-06T11:48:33Z"
-    },
-    {
-      "title": "Neurointensivist",
-      "company": "PeaceHealth",
-      "location": "Springfield, OR",
-      "state": "OR",
-      "source": "Google Jobs (SerpApi)",
-      "sources": [
-        "Google Jobs (SerpApi)"
-      ],
-      "url": "https://www.monster.com/job-openings/neurointensivist-springfield-or--e40e87d7-4739-4355-a436-4081e609fa85",
-      "posted_at": null,
-      "updated_at": null,
-      "description": "Join an established Neurointensivist team (3 physicians and soon to be 4 APC team) and Comprehensive Stroke center at RiverBend Neuro ICU, providing 24 hour coverage at the largest hospital between Portland and Sacramento. We serve a large rural catchment area including the southwest, coastal Oregon as well as the surrounding Eugene/Springfield communities and regularly get referrals from critical access hospitals located in these areas. PeaceHealth is also a Level II trauma center with a focus on individualized pa",
-      "salary": "",
-      "employment_type": "",
-      "workplace": "",
-      "category": "Clinical",
-      "confidence": "High",
-      "visa_status": "not_stated",
-      "visa_evidence": "",
-      "status": "not_recently_seen",
-      "id": "ncc-6b80e87108df0993",
-      "first_seen": "2026-11-01T16:34:05Z",
-      "last_seen": "2026-11-01T16:34:05Z"
     }
   ]
 }
